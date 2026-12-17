@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌀 naruto-rasengan
+# 🌀 naruto-cam
 
 **Summon a chakra orb with your open palm — straight from the browser.**
 
